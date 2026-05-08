@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #fafaf9;
+  color: #0a0a0a;
+  -webkit-font-smoothing: antialiased;
+}
+
+.gradient-mesh {
+  background-image:
+    radial-gradient(at 14% 12%, rgba(124, 58, 237, 0.18) 0px, transparent 55%),
+    radial-gradient(at 86% 18%, rgba(56, 189, 248, 0.16) 0px, transparent 55%),
+    radial-gradient(at 50% 100%, rgba(244, 114, 182, 0.12) 0px, transparent 55%);
+}
